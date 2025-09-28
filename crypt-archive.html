@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crypt — Archive — Eternal Awe</title>
+  <meta name="description" content="A quiet vault of past streams, beads, and notes — organized for easy browsing.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+  <style>
+    /* page-local polish for archive lists */
+    .archive { display: grid; gap: 1.25rem; }
+    .year {
+      background: rgba(255,255,255,.94);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+      padding: 1.1rem 1.25rem;
+    }
+    .year h3 { margin: .2rem 0 .6rem; }
+    .list { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; }
+    .list a {
+      text-decoration: none; color: #2a2725; font-weight: 600;
+      padding: .55rem .7rem; border-radius: 10px; display: inline-block;
+      transition: background .2s ease, transform .15s ease;
+    }
+    .list a:hover { background: rgba(0,0,0,.06); transform: translateY(-1px); }
+    .meta { display: inline-block; margin-left: .4rem; opacity: .7; font-weight: 500; }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="assets/logo.svg" alt="Eternal Awe Logo">
+      <span>Eternal Awe</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="site-nav" aria-label="Primary">
+      <a href="nave.html">Nave</a>
+      <a href="aisle-beads.html">Aisle (Beads)</a>
+      <a href="transept-art.html">Transept</a>
+      <a href="apse-compassion.html">Apse</a>
+      <a href="cloister-library.html">Cloister</a>
+      <a href="crypt-archive.html">Crypt</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h1>Crypt — Archive</h1>
+      <p class="tagline">All who remember keep the flame alive.</p>
+    </section>
+
+    <section class="archive" aria-labelledby="archive-list">
+      <!-- Year block: duplicate this .year section for new years -->
+      <article class="year">
+        <h3>2025</h3>
+        <ul class="list">
+          <!-- Example entries: point these to real pages as you publish them -->
+          <li>
+            <a href="nave.html#2025-09-27">Daily Stream — Sep 27</a>
+            <span class="meta">Light Within Light</span>
+          </li>
+          <li>
+            <a href="bead-001.html">Bead 1 — The Kingdom Within</a>
+            <span class="meta">Soft Gold • 528 Hz</span>
+          </li>
+          <li>
+            <a href="bead-002.html">Bead 2 — Already in Your Heart</a>
+            <span class="meta">Rose Smoke • 528 Hz</span>
+          </li>
+          <li>
+            <a href="bead-003.html">Bead 3 — A Door of Quiet</a>
+            <span class="meta">Ash • 396 Hz</span>
+          </li>
+          <li>
+            <a href="transept-art.html">Transept — Art & Melody</a>
+            <span class="meta">Gallery & Soundscapes</span>
+          </li>
+        </ul>
+      </article>
+
+      <!-- Example older year (keep or remove) -->
+      <article class="year">
+        <h3>Foundations</h3>
+        <ul class="list">
+          <li><a href="index.html">Cathedral Entrance (Home)</a> <span class="meta">Structure & Light</span></li>
+          <li><a href="cloister-library.html">Cloister — Library</a> <span class="meta">Notes & Cross-Threads</span></li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Eternal Awe • Memory is devotion.</p>
+  </footer>
+</body>
+</html>
